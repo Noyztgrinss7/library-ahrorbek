@@ -1,0 +1,23 @@
+{
+  "name": "marginalia-react-three-library",
+  "version": "9.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs",
+    "test:math": "node scripts/test-math.mjs"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.180.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0"
+  }
+}

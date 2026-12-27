@@ -1,0 +1,18 @@
+MARGINALIA V9 — ISHLATISH
+
+1. ZIP faylni to‘liq Extract All qiling.
+2. marginalia-react-v9 papkasidagi index.html ni Chrome yoki Edge bilan oching.
+3. Avvalgidek mouse wheel bilan pastga scroll qiling: Three.js 3D kitob
+   0% dan 100% gacha ochiladi va yuqoriga scroll qilganda qaytib yopiladi.
+4. Collection sahifasida har bir kitobda Read PDF tugmasi bor.
+   Reader sahifasida Previous/Next, Single/Spread, Text, zoom va
+   Open PDF / Download PDF tugmalaridan foydalaning. 12 ta PDF pdfs papkasida.
+5. Reading Room sahifasida kompas strelkasini yoki ichki diskini
+   sichqoncha bilan bosib turib istalgan tomonga aylantiring (telefonda barmoq bilan).
+   Qo‘yib yuborganda kompas eng yaqin yo‘nalishga smooth o‘tadi va kitob tavsiya qiladi.
+   N/E/S/W tugmalari va klaviatura strelkalari ham ishlaydi.
+
+PDF'lar: har bir xayoliy kitob asosida yozilgan 5 sahifali original inglizcha
+qisqa hikoya nashri (muqova va 4 hikoya sahifasi). Internet yoki npm shart emas.
+
+React + TypeScript + Three.js manba kodlari src papkasida.
